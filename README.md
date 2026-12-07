@@ -15,6 +15,12 @@
   <img src="https://komarev.com/ghpvc/?username=tashtemirlan&label=Profile%20views&color=0e75b6&style=flat" alt="tashtemirlan" />
 </p>
 
+<h2 align="center">🏆 GitHub Trophies</h2>
+
+<p align="center">
+  <img src="./assets/trophy.svg" alt="Trophies" />
+</p>
+
 ---
 
 <h2 align="center">👨‍💻 About Me</h2>
@@ -60,14 +66,15 @@
 <h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tashtemirlan&theme=zenburn" alt="Profile Details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tashtemirlan&theme=zenburn" alt="Profile Details" />
 </p>
 
 <p align="center">
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tashtemirlan&theme=zenburn" alt="Repositories Per Language" />
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tashtemirlan&theme=zenburn" alt="Most Used Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tashtemirlan&theme=zenburn" alt="Repositories Per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tashtemirlan&theme=zenburn" alt="Most Used Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tashtemirlan&show_icons=true&theme=noctis_minimus" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=tashtemirlan&show_icons=true&include_all_commits=true&theme=noctis_minimus" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=tashtemirlan&langs_count=6&theme=noctis_minimus" alt="Top Languages" />
 </p>
