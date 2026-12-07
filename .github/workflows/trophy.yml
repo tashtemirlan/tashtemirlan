@@ -1,19 +1,20 @@
-name: Update trophies
+name: Update profile cards
 
 on:
   schedule:
-    - cron: "0 0 * * *"   
-  workflow_dispatch:       
+    - cron: "0 0 * * *"   # каждый день в 06:00 по Бишкеку
+  workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  trophy:
+  cards:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
+      # --- Trophies ---
       - uses: actions/checkout@v4
         with:
           repository: ryo-ma/github-profile-trophy
@@ -23,7 +24,7 @@ jobs:
         with:
           deno-version: v1.x
 
-      - name: Generate SVG
+      - name: Generate trophies
         working-directory: trophy-src
         env:
           GITHUB_TOKEN1: ${{ secrets.TROPHY_PAT }}
@@ -33,10 +34,19 @@ jobs:
           deno run --allow-net --allow-env --allow-read --allow-write \
             ./render_svg.ts tashtemirlan ../assets/trophy.svg onedark
 
+      # --- Stats card (с приватными репозиториями) ---
+      - name: Generate stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=tashtemirlan&show_icons=true&include_all_commits=true&count_private=true&theme=noctis_minimus
+          path: assets/stats.svg
+          token: ${{ secrets.TROPHY_PAT }}
+
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add assets/trophy.svg
-          git diff --cached --quiet || git commit -m "Update trophies"
+          git add assets/*.svg
+          git diff --cached --quiet || git commit -m "Update profile cards"
           git push
