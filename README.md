@@ -112,7 +112,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=tashtemirlan&show_icons=true&include_all_commits=true&theme=noctis_minimus" alt="GitHub Stats" />
+  <img src="./assets/stats.svg" alt="GitHub Stats" />
 </p>
 
 ---
