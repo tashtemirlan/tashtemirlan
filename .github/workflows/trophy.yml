@@ -1,0 +1,42 @@
+name: Update trophies
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   
+  workflow_dispatch:       
+
+permissions:
+  contents: write
+
+jobs:
+  trophy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          repository: ryo-ma/github-profile-trophy
+          path: trophy-src
+
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v1.x
+
+      - name: Generate SVG
+        working-directory: trophy-src
+        env:
+          GITHUB_TOKEN1: ${{ secrets.TROPHY_PAT }}
+          GITHUB_TOKEN2: ${{ secrets.TROPHY_PAT }}
+        run: |
+          touch .env
+          deno run --allow-net --allow-env --allow-read --allow-write \
+            ./render_svg.ts tashtemirlan ../assets/trophy.svg onedark
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/trophy.svg
+          git diff --cached --quiet || git commit -m "Update trophies"
+          git push
