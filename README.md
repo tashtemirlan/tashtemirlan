@@ -76,5 +76,4 @@
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=tashtemirlan&show_icons=true&include_all_commits=true&theme=noctis_minimus" alt="GitHub Stats" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=tashtemirlan&langs_count=6&theme=noctis_minimus" alt="Top Languages" />
 </p>
