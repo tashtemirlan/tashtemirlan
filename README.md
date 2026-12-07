@@ -1,18 +1,27 @@
-<h1 align="center">Hi there, I'm Temirlan Tashtanov 👋</h1>
+<h1 align="center">Hi, I'm Temirlan Tashtanov 👋</h1>
 
 <p align="center">
-  <b>💙 Senior Flutter Engineer | Dart | Go | Math Enthusiast 💙</b>
+  <b>Lead Flutter Developer @ Akebono World · Founder of <a href="https://teit.dev">TEIT DEV</a></b>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+  Flutter · Dart · Go · Kotlin — mobile, web and backend for products used by tens of thousands of people every day
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=tashtemirlan&label=Profile%20views&color=0e75b6&style=flat" alt="tashtemirlan" />
+  <img src="https://komarev.com/ghpvc/?username=tashtemirlan&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
 <h2 align="center">🏆 GitHub Trophies</h2>
@@ -26,42 +35,70 @@
 <h2 align="center">👨‍💻 About Me</h2>
 
 <p align="center">
-  I am a passionate <b>Dart Developer</b> who thrives on building innovative and efficient applications.  
-  My love for <b>math</b> and <b>Go</b> fuels my problem-solving approach, allowing me to create optimized and scalable solutions.  
-  I enjoy bringing ideas to life through mobile and backend development, constantly pushing boundaries to build something incredible. 🚀  
-  <br><br>
-  🌍 Check out my portfolio: <a href="https://teit.dev" target="_blank"><b>teit.dev</b></a>
+  🚀 <b>4+ years</b> of commercial development — from Kotlin intern to Flutter lead<br>
+  📱 Built <b>Zherdesh</b> — <b>100k+ downloads</b>, <b>25k daily users</b><br>
+  🏦 Led the core development of an <b>internal banking platform</b> at Kyrgyzkommertsbank<br>
+  🏢 Founder of <b>TEIT DEV</b> — mobile apps, CRM/ERP systems, hardware and payment integrations<br>
+  🧩 Clean Architecture · modular GraphQL · Riverpod · GetX · go_router · Go backends
 </p>
 
-<h2 align="center">🚀 Recent Projects</h2>
-
-### 🎮 [PokeMaster](https://github.com/tashtemirlan/pokeMaster)  
-📱 A thrilling Pokémon-inspired mobile game where you can **battle, capture, and train** Pokémon right from your phone!  
-🌟 Features:
-- Dynamic Pokémon battles with strategic moves  
-- Stunning animations built with Flutter  
-- Immersive gameplay experience  
-
 ---
 
-### 📢 [Zherdesh](https://github.com/tashtemirlan/Zherdesh) | [Website](https://zherdesh.ru)  
-🏙️ A **community-driven mobile platform** designed for **Kyrgyz people in Moscow** to post and browse advertisements.  
-🌟 Features:
-- Post & find services, products, or jobs easily  
-- User-friendly interface for a seamless experience  
-- Designed to connect the Kyrgyz community abroad  
+<h2 align="center">🔥 Featured Work</h2>
+
+<h3 align="center">🏦 Internal Banking Platform — Kyrgyzkommertsbank</h3>
+
+<p align="center">
+  A <b>Flutter Web</b> system that unified the work of accounting, the card department,<br>
+  analytics, the mobile team, treasury and other departments of the bank.<br><br>
+  Designed and wrote the <b>core architecture</b> · Led a team of <b>2 developers</b> as Flutter Lead<br>
+  Earlier: Kotlin developer on the bank's Android app (intern → junior)<br>
+  <i>Private codebase</i>
+</p>
+
+<h3 align="center">📢 <a href="https://github.com/tashtemirlan/Zherdesh">Zherdesh</a> · <a href="https://zherdesh.ru">zherdesh.ru</a></h3>
+
+<p align="center">
+  Classifieds platform for the Kyrgyz community in Russia — housing, jobs, services, cars.<br><br>
+  <b>100k+ downloads</b> on App Store & Google Play · <b>25k daily users</b><br>
+  Paid promotions · subscription plans · wallet top-ups · Robokassa payments<br>
+  Sign in with Apple / Google / VK · Kyrgyz & Russian localization · AppMetrica analytics<br><br>
+  <a href="https://apps.apple.com/kg/app/zherdesh/id6478204121"><img src="https://img.shields.io/badge/App%20Store-000000?style=for-the-badge&logo=apple&logoColor=white" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.zherdeshapp.zherdeshmobileapplication"><img src="https://img.shields.io/badge/Google%20Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" /></a>
+</p>
+
+<h3 align="center">🏢 <a href="https://teit.dev">TEIT DEV</a> — Software Studio</h3>
+
+<p align="center">
+  🚗 <b>Smart parking</b> — license plate recognition, allow/deny lists, real-time events<br>
+  🔐 <b>Face access control</b> on Hikvision terminals with role & company management<br>
+  🏬 <b>Business center management</b> — floor plans, leases, payments, reports<br>
+  👥 <b>HR platform</b> — shifts, timesheets, documents, encrypted personal data<br>
+  📄 <b>Estimates builder</b> for security installers — used by two security companies<br><br>
+  <b>Stack:</b> Flutter · Go · PostgreSQL · Redis · Next.js · Docker · Hikvision ISAPI · Dahua SDK · bank & QR payments
+</p>
+
+<h3 align="center">🛍️ E-commerce</h3>
+
+<p align="center">
+  💄 <a href="https://loulicosmetics.com"><b>Louli Cosmetics</b></a> — large cosmetics store in Vietnam: 40+ brands, curated collections,<br>
+  combo deals, order confirmation via Zalo / WhatsApp, multilingual storefront, admin panel with FIFO inventory<br><br>
+    🌸 <a href="https://louliparfum.com"><b>Louli Parfum</b></a> — niche & designer fragrance boutique: scent-family navigation,<br>
+  gift sets and decants, quick ordering via Zalo / WhatsApp, multilingual catalog, shared admin & inventory core <br><br>
+  🎂 <b>TerraTort</b> — cake shop ordering app with in-app payment and Glovo delivery<br>
+  <a href="https://apps.apple.com/us/app/terra-tort/id6744176024"><img src="https://img.shields.io/badge/App%20Store-000000?style=for-the-badge&logo=apple&logoColor=white" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.terratort.terratort&hl=en"><img src="https://img.shields.io/badge/Google%20Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" /></a>
+</p>
+
+<h3 align="center">🧪 Side Projects</h3>
+
+<p align="center">
+  <a href="https://github.com/tashtemirlan/material_to_do_dart">MaterialTodo</a> — Flutter app + <a href="https://github.com/tashtemirlan/go_backend_todo">Go backend</a><br>
+  <a href="https://github.com/tashtemirlan/real_time_flutter_app">Real-time Translator</a> — speech recognition + instant translation with ML Kit<br>
+  <a href="https://github.com/tashtemirlan/pokeMaster">PokeMaster</a> — Pokémon-inspired Flutter game
+</p>
 
 ---
-
-### ✅ [MaterialTodo](https://github.com/tashtemirlan/material_to_do_dart)  
-📋 A beautifully crafted **To-Do list app** with a sleek **Material UI** for task management.  
-
-🔹 **Frontend:** [MaterialTodo UI](https://github.com/tashtemirlan/material_to_do_dart)  
-🔹 **Backend:** [Go Backend](https://github.com/tashtemirlan/go_backend_todo) (Scalable & lightweight API built with Go)  
-
----
-
-
 
 <h2 align="center">📊 GitHub Stats</h2>
 
@@ -76,4 +113,11 @@
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=tashtemirlan&show_icons=true&include_all_commits=true&theme=noctis_minimus" alt="GitHub Stats" />
+</p>
+
+---
+
+<p align="center">
+  <a href="https://teit.dev"><img src="https://img.shields.io/badge/TEIT%20DEV-000000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/tashtanov/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
